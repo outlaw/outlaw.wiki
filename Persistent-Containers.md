@@ -23,3 +23,9 @@ db:
 
 Now your data is persistent outside of docker-compose + outlaw.
 
+
+Issues:
+https://github.com/docker/compose/issues/613
+https://github.com/docker/compose/issues/942
+https://github.com/docker/compose/issues/1896
+https://github.com/docker/compose/issues/1210
